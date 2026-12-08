@@ -1,0 +1,6 @@
+.envoltorio-tabela { overflow-x: auto; border: 1px solid var(--cinza); border-radius: 14px; background: var(--branco); }
+table { width: 100%; border-collapse: collapse; }
+caption { padding: 1rem; text-align: left; font-weight: 700; background: var(--verde-claro); }
+th, td { padding: 1rem; text-align: left; border-bottom: 1px solid var(--cinza); }
+th { background: var(--verde-escuro); color: var(--branco); }
+tbody tr:hover { background: var(--fundo); }
