@@ -1,0 +1,32 @@
+.layout-contato { display: grid; grid-template-columns: 0.75fr 1.25fr; gap: 3rem; align-items: start; }
+.info-contato { padding: 2rem; border: 1px solid var(--cinza); border-radius: 12px; background: var(--verde-claro); }
+.info-contato h2 { font-size: 1.8rem; }
+.info-contato address { font-style: normal; }
+.info-contato a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+form { padding: 2rem; border: 1px solid var(--cinza); border-radius: 18px; background: var(--branco); }
+fieldset { margin: 0 0 1.5rem; border: 1px solid var(--cinza); border-radius: 12px; padding: 1.25rem; }
+legend { padding-inline: 0.5rem; font-weight: 800; }
+.grade-formulario { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.campo-formulario { display: flex; flex-direction: column; margin-bottom: 1rem; }
+label { font-weight: 700; }
+input, select, textarea { width: 100%; margin-top: 0.35rem; border: 1px solid var(--verde); border-radius: 6px; padding: 0.75rem; background: var(--branco); font: inherit; }
+input:hover, select:hover, textarea:hover { border-color: var(--verde-escuro); }
+input:invalid:not(:placeholder-shown), select:invalid, textarea:invalid:not(:placeholder-shown), .campo-invalido { border-color: var(--erro); }
+input:focus, select:focus, textarea:focus { border-color: var(--verde); }
+.grupo-opcoes label { display: inline-flex; align-items: center; gap: 0.35rem; margin-right: 1.25rem; }
+.grupo-opcoes input, .caixa-selecao input { width: auto; margin: 0; }
+.caixa-selecao { display: flex; align-items: center; gap: 0.5rem; }
+.mensagem-erro { min-height: 1.2rem; margin-top: 0.25rem; color: var(--erro); font-size: 0.85rem; }
+.status-formulario { display: none; margin: 0 0 1rem; border-radius: 8px; padding: 0.75rem; background: #e8f2ea; color: var(--sucesso); font-weight: 700; }
+.status-formulario.ativo { display: block; }
+.status-formulario.pulsar { animation: pulsar 500ms ease; }
+.acoes-formulario { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+.aviso-projeto { padding: 0.85rem; border-left: 4px solid var(--amarelo); background: var(--branco); }
+
+@media (max-width: 900px) {
+  .layout-contato { grid-template-columns: 1fr; }
+}
+@media (max-width: 680px) {
+  .grade-formulario { grid-template-columns: 1fr; }
+  form, .info-contato { padding: 1.25rem; }
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fale com a MAIAÇÃO STORE sobre camisas, tamanhos e modelos."><title>Contato | MAIAÇÃO STORE</title>
+  <link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/contato.css"><script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="cabecalho-site"><nav class="barra-navegacao conteiner" aria-label="Navegação principal"><a class="marca" href="index.html" aria-label="MAIAÇÃO STORE, página inicial">MAIAÇÃO<span> STORE</span></a><button class="botao-menu" type="button" aria-expanded="false" aria-controls="menu-principal">Menu</button><ul class="links-navegacao" id="menu-principal"><li><a href="index.html">Início</a></li><li><a href="sobre.html">Sobre nós</a></li><li><a href="produtos.html">Camisas</a></li><li><a href="galeria.html">Galeria</a></li><li><a href="contato.html" aria-current="page">Contato</a></li></ul></nav></header>
+  <main>
+    <header class="cabecalho-pagina conteiner"><p class="etiqueta">Dúvidas ou sugestões</p><h1>Fale com a gente</h1></header>
+    <section class="secao conteiner layout-contato" aria-label="Informações e formulário de contato">
+      <aside class="info-contato"><h2>MAIAÇÃO STORE</h2><p>Use o formulário para enviar dúvidas sobre camisas, tamanhos e modelos.</p><p class="aviso-projeto">Projeto acadêmico demonstrativo: as mensagens não são enviadas a uma loja real.</p></aside>
+      <form id="form-contato" action="#" method="post" novalidate>
+        <p id="status-formulario" class="status-formulario" role="status" aria-live="polite"></p>
+        <fieldset><legend>Seus dados</legend>
+          <div class="grade-formulario">
+            <div class="campo-formulario"><label for="nome">Nome completo</label><input type="text" id="nome" name="nome" minlength="3" maxlength="80" placeholder="Seu nome completo" required><small class="mensagem-erro" id="erro-nome"></small></div>
+            <div class="campo-formulario"><label for="email">E-mail</label><input type="email" id="email" name="email" placeholder="nome@email.com" required><small class="mensagem-erro" id="erro-email"></small></div>
+            <div class="campo-formulario"><label for="telefone">Telefone</label><input type="tel" id="telefone" name="telefone" pattern="[0-9\(\)\s\-]{10,15}" placeholder="(81) 99999-9999" required><small class="mensagem-erro" id="erro-telefone"></small></div>
+          </div>
+        </fieldset>
+        <fieldset><legend>Sobre seu contato</legend>
+          <div class="campo-formulario"><label for="assunto">Assunto</label><select id="assunto" name="assunto" required><option value="">Selecione uma opção</option><option value="duvida">Dúvida sobre produto</option><option value="pedido">Acompanhar pedido</option><option value="troca">Troca ou devolução</option></select><small class="mensagem-erro" id="erro-assunto"></small></div>
+          <fieldset class="grupo-opcoes"><legend>Forma de resposta</legend><label><input type="radio" name="resposta" value="email" checked required> E-mail</label><label><input type="radio" name="resposta" value="telefone"> Telefone</label></fieldset>
+          <div class="campo-formulario"><label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" rows="5" minlength="10" maxlength="500" placeholder="Conte como podemos ajudar" required></textarea><small class="mensagem-erro" id="erro-mensagem"></small></div>
+          <label class="caixa-selecao"><input type="checkbox" id="autorizacao" name="autorizacao" required> Autorizo o contato da loja.</label><small class="mensagem-erro" id="erro-autorizacao"></small>
+        </fieldset>
+        <div class="acoes-formulario"><button class="botao" type="submit">Enviar mensagem</button><button class="botao botao-contorno" id="limpar-formulario" type="reset">Limpar formulário</button></div>
+      </form>
+    </section>
+  </main>
+  <footer class="rodape-site"><div class="conteiner conteudo-rodape"><p><strong>MAIAÇÃO STORE.</strong> Camisas para quem vive o futebol.</p><nav aria-label="Navegação do rodapé"><a href="contato.html">Fale conosco</a></nav><p>&copy; 2026 MAIAÇÃO STORE</p></div></footer>
+</body>
+</html>
