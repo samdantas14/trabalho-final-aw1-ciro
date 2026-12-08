@@ -1,0 +1,15 @@
+.destaque { min-height: 560px; display: grid; align-items: center; background: linear-gradient(90deg, rgba(10, 34, 26, 0.88), rgba(10, 34, 26, 0.2)), url('../imagens/camisa-selecao-brasil.jpg') center 38% / cover no-repeat; color: var(--branco); }
+.conteudo-destaque { padding-block: 5rem; }
+.destaque h1 { max-width: 700px; margin: 0.5rem 0 1rem; font-family: var(--fonte-titulo); font-size: clamp(2.8rem, 6vw, 5rem); line-height: 1.05; }
+.conteudo-destaque > p:not(.etiqueta) { max-width: 520px; font-size: 1.12rem; }
+.destaque .etiqueta { color: var(--amarelo); }
+.destaque .botao { border-color: var(--amarelo); background: var(--amarelo); color: var(--verde-escuro); }
+.destaque .botao:hover { background: var(--branco); border-color: var(--branco); }
+.titulo-secao { margin-bottom: 1.75rem; }
+.manifesto { background: var(--verde-escuro); color: var(--branco); }
+.conteudo-manifesto { padding-block: 4rem; text-align: center; }
+.manifesto h2 { margin: 0 0 0.8rem; font-family: var(--fonte-titulo); font-size: clamp(2rem, 4.5vw, 3.5rem); }
+
+@media (max-width: 680px) {
+  .destaque { min-height: 480px; background-position: 58% center; }
+}
